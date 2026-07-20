@@ -1,0 +1,7 @@
+D:\.NET\Experiment_1\Experiment_1\bin\Debug\Experiment_1.exe.config
+D:\.NET\Experiment_1\Experiment_1\bin\Debug\Experiment_1.exe
+D:\.NET\Experiment_1\Experiment_1\bin\Debug\Experiment_1.pdb
+D:\.NET\Experiment_1\Experiment_1\obj\Debug\Experiment_1.csproj.AssemblyReference.cache
+D:\.NET\Experiment_1\Experiment_1\obj\Debug\Experiment_1.csproj.CoreCompileInputs.cache
+D:\.NET\Experiment_1\Experiment_1\obj\Debug\Experiment_1.exe
+D:\.NET\Experiment_1\Experiment_1\obj\Debug\Experiment_1.pdb
